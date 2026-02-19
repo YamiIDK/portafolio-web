@@ -1,0 +1,15 @@
+{
+  "title": "Econet - Landing Page de Optimización Tributaria",
+  "description": "Landing Page corporativa optimizada para la conversión de leads (E-book gratuito), incluyendo diseño responsivo y automatización de datos.",
+  "tech": [
+    "Elementor",
+    "WordPress (Static)",
+    "CSS3 Personalizado",
+    "Make.com (Integromat)",
+    "Contact Form 7",
+    "Google Sheets API"
+  ],
+  "githubUrl": "https://github.com/YamiIDK/landing-econet",
+  "demoUrl": "https://69972a35ae1ad57de594ca96--delightful-crumble-ce012f.netlify.app/",
+  "image": "screenshot.png"
+}
