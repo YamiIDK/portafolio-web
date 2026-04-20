@@ -1,0 +1,51 @@
+{
+  "header": {
+    "name": "Cristian Gallardo",
+    "home": "Início",
+    "profile": "Meu Perfil",
+    "skills": "Habilidades",
+    "projects": "Projetos",
+    "contact": "Contato"
+  },
+  "hero": {
+    "title": "Arquiteto de Soluções Digitais e Desenvolvedor Web Full Stack",
+    "subtitle": "Construo plataformas digitais robustas e escaláveis, focadas em entregar alto valor técnico com custos sustentáveis para negócios em crescimento.",
+    "cta1": "Explorar Projetos",
+    "cta2": "Entrar em Contato"
+  },
+  "profile": {
+    "title": "Meu Perfil",
+    "perspective": "A Perspectiva Gallardo",
+    "perspective_text": "Acredito em código limpo e tecnologias escaláveis. Uso ferramentas open-source para reduzir custos sem perder qualidade. Cada linha de código deve resolver um problema real do negócio.",
+    "educational": "Papel Educacional",
+    "educational_text": "Além do desenvolvimento, compartilho meu conhecimento técnico através de plataformas educacionais para promover boas práticas na comunidade.",
+    "trajectory": "Trajetória",
+    "trajectory_items": [
+      "+5 anos desenvolvendo soluções web empresariais",
+      "Especialista em arquiteturas escaláveis e otimização de custos",
+      "Foco em startups e empresas em crescimento"
+    ]
+  },
+  "skills": {
+    "title": "Habilidades Técnicas"
+  },
+  "projects": {
+    "title": "Projetos Recentes",
+    "expand": "Ver todos",
+    "close": "Fechar",
+    "code": "Código",
+    "demo": "Demo"
+  },
+  "contact": {
+    "title": "Vamos Colaborar no Seu Próximo Projeto Digital",
+    "subtitle": "Se o seu negócio precisa de uma plataforma robusta com eficiência de custos, entre em contato para avaliarmos seu projeto sem compromisso.",
+    "form_name": "Nome",
+    "form_email": "Email",
+    "form_message": "Mensagem",
+    "form_submit": "Enviar Mensagem",
+    "direct_contact": "Ou fale comigo diretamente:"
+  },
+  "footer": {
+    "copyright": "© 2025 - Cristian Gallardo - Soluções Digitais"
+  }
+}

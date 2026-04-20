@@ -30,7 +30,7 @@ body {
 /* Animaciones personalizadas */
 @keyframes fadeIn {
   from { opacity: 0; transform: translateY(20px); }
-  to { opacity: 1; transform: translateY(0); }
+  to   { opacity: 1; transform: translateY(0); }
 }
 
 .fade-in {
@@ -47,24 +47,147 @@ header.scrolled {
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
 }
 
-/* Navegación móvil */
+/* ============================================================
+   CUSTOM FLAG LANGUAGE SWITCHER
+   CORRECCIÓN: reemplaza el <select> nativo por un dropdown
+   personalizado con banderas emoji
+   ============================================================ */
+#lang-switcher {
+  position: relative;
+  z-index: 60;
+}
+
+#lang-btn {
+  background-color: rgba(57, 19, 56, 0.5);
+  border: 1px solid var(--color2);
+  border-radius: 0.5rem;
+  padding: 0.35rem 0.75rem;
+  font-size: 1.25rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+#lang-btn:hover {
+  background-color: rgba(86, 28, 84, 0.6);
+  border-color: var(--color1);
+}
+
+#lang-btn:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(114, 38, 113, 0.5);
+}
+
+#lang-chevron {
+  transition: transform 0.2s ease;
+}
+
+#lang-dropdown {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 0.5rem);
+  background-color: #2a0d29;
+  border: 1px solid var(--color2);
+  border-radius: 0.75rem;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  min-width: 56px;
+}
+
+#lang-dropdown.hidden {
+  display: none;
+}
+
+.lang-option {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 0.6rem 1rem;
+  font-size: 1.25rem;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.lang-option:last-child {
+  border-bottom: none;
+}
+
+.lang-option:hover {
+  background-color: rgba(114, 38, 113, 0.3);
+}
+
+/* ============================================================
+   NAVEGACIÓN MÓVIL
+   ============================================================ */
 #mobile-menu {
   max-height: 0;
   overflow: hidden;
-  transition: max-height 0.3s ease;
+  transition: max-height 0.3s ease-in-out;
+  background-color: rgba(57, 19, 56, 0.95);
+  backdrop-filter: blur(10px);
 }
 
 #mobile-menu.active {
   max-height: 500px;
 }
 
-/* Secciones */
+#mobile-menu a {
+  display: block;
+  padding: 0.75rem 1rem;
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+#mobile-menu a:hover {
+  color: var(--color1);
+}
+
+#mobile-menu a:last-child {
+  border-bottom: none;
+}
+
+/* Mobile Menu Button */
+#mobile-menu-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+  transition: transform 0.3s ease;
+}
+
+#mobile-menu-btn:hover  { transform: scale(1.1); }
+#mobile-menu-btn:focus  { outline: none; }
+
+#mobile-menu-btn svg {
+  transition: transform 0.3s ease;
+}
+
+/* Body overflow cuando menú móvil está abierto */
+body.menu-open {
+  overflow: hidden;
+}
+
+/* ============================================================
+   SECCIONES
+   ============================================================ */
 section {
   position: relative;
   overflow: hidden;
 }
 
-/* Tarjetas de habilidades */
+/* ============================================================
+   SKILL CARDS
+   ============================================================ */
 .skill-card {
   background-color: rgba(57, 19, 56, 0.3);
   backdrop-filter: blur(10px);
@@ -80,7 +203,9 @@ section {
   box-shadow: 0 10px 30px rgba(114, 38, 113, 0.3);
 }
 
-/* Slider de proyectos */
+/* ============================================================
+   SWIPER / SLIDER DE PROYECTOS
+   ============================================================ */
 .swiper {
   width: 100%;
   height: 400px;
@@ -106,7 +231,9 @@ section {
   color: var(--color1) !important;
 }
 
-/* Tarjetas de proyectos */
+/* ============================================================
+   PROJECT CARDS
+   ============================================================ */
 .project-card {
   background: rgba(57, 19, 56, 0.3);
   backdrop-filter: blur(10px);
@@ -152,20 +279,14 @@ section {
   font-size: 0.875rem;
 }
 
-/* Botón expandir proyectos */
-#expand-projects {
-  position: absolute;
-  bottom: 20px;
-  right: 20px;
-  z-index: 10;
-}
-
 /* Grid de proyectos expandido */
 #projects-grid {
   animation: fadeIn 0.5s ease-out;
 }
 
-/* Formulario de contacto */
+/* ============================================================
+   FORMULARIO DE CONTACTO
+   ============================================================ */
 input, textarea {
   background: rgba(29, 9, 28, 0.5) !important;
   border: 1px solid rgba(86, 28, 84, 0.5) !important;
@@ -186,7 +307,41 @@ input::placeholder, textarea::placeholder {
   color: rgba(255, 255, 255, 0.5);
 }
 
-/* Botones */
+#contacto label {
+  color: white !important;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+#contacto input,
+#contacto textarea {
+  background-color: rgba(29, 9, 28, 0.7) !important;
+  border: 1px solid rgba(114, 38, 113, 0.5) !important;
+  color: white !important;
+}
+
+#contacto input:focus,
+#contacto textarea:focus {
+  border-color: var(--color1) !important;
+  box-shadow: 0 0 0 3px rgba(114, 38, 113, 0.2);
+  outline: none;
+}
+
+#contacto button[type="submit"] {
+  background-color: var(--color1) !important;
+  color: white !important;
+}
+
+#contacto button[type="submit"]:hover {
+  background-color: var(--color2) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(114, 38, 113, 0.4);
+}
+
+/* ============================================================
+   BOTONES GENERALES
+   ============================================================ */
 button, .btn-primary {
   background-color: var(--color1);
   transition: all 0.3s ease;
@@ -204,25 +359,30 @@ button:hover, .btn-primary:hover {
   box-shadow: 0 5px 15px rgba(114, 38, 113, 0.4);
 }
 
-/* Footer */
+/* ============================================================
+   FOOTER
+   ============================================================ */
 footer {
   background: rgba(29, 9, 28, 0.8);
   backdrop-filter: blur(10px);
 }
 
-/* Efectos de hover para enlaces */
+/* ============================================================
+   HOVER EN ENLACES
+   ============================================================ */
 a:hover {
   color: var(--color1);
   transition: color 0.3s ease;
 }
 
-/* Animaciones AOS personalizadas */
+/* ============================================================
+   ANIMACIONES AOS PERSONALIZADAS
+   ============================================================ */
 [data-aos="fade-right"] {
   transform: translateX(-50px);
   opacity: 0;
   transition-property: transform, opacity;
 }
-
 [data-aos="fade-right"].aos-animate {
   transform: translateX(0);
   opacity: 1;
@@ -233,7 +393,6 @@ a:hover {
   opacity: 0;
   transition-property: transform, opacity;
 }
-
 [data-aos="fade-left"].aos-animate {
   transform: translateX(0);
   opacity: 1;
@@ -244,57 +403,18 @@ a:hover {
   opacity: 0;
   transition-property: transform, opacity;
 }
-
 [data-aos="fade-up"].aos-animate {
   transform: translateY(0);
   opacity: 1;
 }
 
-/* Diseño responsive */
-@media (max-width: 768px) {
-  .swiper {
-    height: 300px;
-  }
-  
-  .project-card img {
-    height: 150px;
-  }
-  
-  h1 {
-    font-size: 2rem !important;
-  }
-  
-  .text-xl {
-    font-size: 1rem !important;
-  }
-}
-
-@media (max-width: 480px) {
-  .swiper {
-    height: 250px;
-  }
-  
-  .project-card-content {
-    padding: 1rem;
-  }
-  
-  .project-card h3 {
-    font-size: 1rem;
-  }
-  
-  .project-tech span {
-    font-size: 0.75rem;
-    padding: 0.2rem 0.5rem;
-  }
-}
-
-/* Loader */
+/* ============================================================
+   LOADER
+   ============================================================ */
 .loader {
   position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
   background-color: var(--color4);
   display: flex;
   justify-content: center;
@@ -309,8 +429,7 @@ a:hover {
 }
 
 .loader-spinner {
-  width: 50px;
-  height: 50px;
+  width: 50px; height: 50px;
   border: 3px solid rgba(114, 38, 113, 0.3);
   border-top-color: var(--color1);
   border-radius: 50%;
@@ -321,142 +440,71 @@ a:hover {
   to { transform: rotate(360deg); }
 }
 
-/* Efecto de parallax para el hero section */
+/* ============================================================
+   PARALLAX BG
+   ============================================================ */
 .parallax-bg {
   position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
   background: linear-gradient(135deg, rgba(114, 38, 113, 0.2), rgba(29, 9, 28, 0.8));
   z-index: -1;
 }
 
-/* Estilos adicionales para el formulario */
-#contacto {
-  background-color: var(--color4);
-}
-
-#contacto label {
-  color: white !important;
-  font-weight: 600;
-  margin-bottom: 0.5rem;
-  display: block;
-}
-
-#contacto input,
-#contacto textarea {
-  background-color: rgba(29, 9, 28, 0.7) !important;
-  border: 1px solid rgba(114, 38, 113, 0.5) !important;
-  color: white !important;
-  border-radius: 0.5rem;
-  padding: 0.75rem 1rem;
-  width: 100%;
-  transition: all 0.3s ease;
-}
-
-#contacto input:focus,
-#contacto textarea:focus {
-  border-color: var(--color1) !important;
-  box-shadow: 0 0 0 3px rgba(114, 38, 113, 0.2);
-  outline: none;
-}
-
-#contacto button[type="submit"] {
-  background-color: var(--color1) !important;
-  color: white !important;
-  border: none;
-  border-radius: 0.5rem;
-  padding: 0.75rem 1.5rem;
-  font-weight: 600;
-  cursor: pointer;
-  transition: all 0.3s ease;
-}
-
-#contacto button[type="submit"]:hover {
-  background-color: var(--color2) !important;
-  transform: translateY(-2px);
-  box-shadow: 0 5px 15px rgba(114, 38, 113, 0.4);
-}
-/* Mobile Menu Styles */
-#mobile-menu {
-  max-height: 0;
-  overflow: hidden;
-  transition: max-height 0.3s ease-in-out;
-  background-color: rgba(57, 19, 56, 0.95);
-  backdrop-filter: blur(10px);
-}
-
-#mobile-menu.active {
-  max-height: 500px;
-  transition: max-height 0.3s ease-in-out;
-}
-
-#mobile-menu a {
-  display: block;
-  padding: 0.75rem 1rem;
-  color: white;
-  text-decoration: none;
-  transition: color 0.3s ease;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-}
-
-#mobile-menu a:hover {
-  color: #722671;
-}
-
-#mobile-menu a:last-child {
-  border-bottom: none;
-}
-
-/* Mobile Menu Button */
-#mobile-menu-btn {
-  background: none;
-  border: none;
-  cursor: pointer;
-  padding: 0.5rem;
-  transition: transform 0.3s ease;
-}
-
-#mobile-menu-btn:hover {
-  transform: scale(1.1);
-}
-
-#mobile-menu-btn:focus {
-  outline: none;
-}
-
-/* Animation for mobile menu button */
-#mobile-menu-btn svg {
-  transition: transform 0.3s ease;
-}
-
-#mobile-menu.active + #mobile-menu-btn svg {
-  transform: rotate(90deg);
-}
-
-/* Body overflow when mobile menu is open */
-body.menu-open {
-  overflow: hidden;
-}
-
-/* Responsive adjustments */
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
 @media (max-width: 768px) {
+  .swiper {
+    height: 300px;
+  }
+
+  .project-card img {
+    height: 150px;
+  }
+
+  h1 {
+    font-size: 2rem !important;
+  }
+
+  .text-xl {
+    font-size: 1rem !important;
+  }
+
   header {
     padding: 1rem 0;
   }
-  
+
   #mobile-menu {
     position: fixed;
-    top: 80px;
+    top: 72px;
     left: 0;
     width: 100%;
     z-index: 40;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
   }
-  
+
   #mobile-menu.active {
-    max-height: calc(100vh - 80px);
+    max-height: calc(100vh - 72px);
     overflow-y: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .swiper {
+    height: 250px;
+  }
+
+  .project-card-content {
+    padding: 1rem;
+  }
+
+  .project-card h3 {
+    font-size: 1rem;
+  }
+
+  .project-tech span {
+    font-size: 0.75rem;
+    padding: 0.2rem 0.5rem;
   }
 }

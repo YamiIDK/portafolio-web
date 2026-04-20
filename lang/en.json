@@ -47,6 +47,10 @@
     "form_email": "Email",
     "form_message": "Message",
     "form_submit": "Send Message",
+    "form_name_placeholder": "Your full name",
+    "form_email_placeholder": "your@email.com",
+    "form_message_placeholder": "Tell me about your project...",
+    "sending": "Sending...",
     "direct_contact": "Or contact me directly:"
   },
   "footer": {
