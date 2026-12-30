@@ -1,8 +1,30 @@
 {
-  "title": "Plataforma de Gestión de Contactos (MVP)",
-  "description": "Proyecto de Práctica/Autodidacta (Demostración de Habilidades). Desarrollado para aplicar y validar conocimientos de desarrollo Backend en un entorno real.",
-  "tech": ["Laravel 12", "PHP 8.3", "MySQL", "Tailwind CSS", "Git", "Bitbucket"],
-  "githubUrl": "https://bitbucket.org/thegallardocode/sistema-contactos/src/main/",
-  "demoUrl": "https://raw.githubusercontent.com/YamiIDK/portafolio-web/refs/heads/main/proyectos/proyecto4/screenshot.png",
-  "image": "screenshot.png"
+  "servicio": "sistema",
+  "tipo": "practica",
+  "imagen": "captura.webp",
+  "tecnologias": [
+    "Laravel 12",
+    "PHP 8.3",
+    "MySQL",
+    "Tailwind CSS"
+  ],
+  "codigo": "https://bitbucket.org/thegallardocode/sistema-contactos/src/main/",
+  "demo": "",
+  "textos": {
+    "es": {
+      "titulo": "Gestión de contactos",
+      "problema": "Guardar contactos en un solo lugar, con acceso privado para cada usuario.",
+      "solucion": "Aplicación web con registro, inicio de sesión, panel de resumen y pantallas para crear, editar y borrar contactos."
+    },
+    "pt": {
+      "titulo": "Gestão de contatos",
+      "problema": "Guardar contatos em um só lugar, com acesso privado para cada usuário.",
+      "solucion": "Aplicação web com cadastro, login, painel de resumo e telas para criar, editar e excluir contatos."
+    },
+    "en": {
+      "titulo": "Contact manager",
+      "problema": "Keep contacts in one place, with private access for each user.",
+      "solucion": "Web app with sign-up, login, a summary dashboard and screens to create, edit and delete contacts."
+    }
+  }
 }

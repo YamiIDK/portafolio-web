@@ -1,8 +1,29 @@
 {
-  "title": "No Gluten Flour - E-commerce",
-  "description": "Landing Page para empresa de harinas libres de gluten",
-  "tech": ["HTML", "CSS", "javascript"],
-  "githubUrl": "https://github.com/YamiIDK/Demos/tree/main/proyecto1",
-  "demoUrl": "https://yamiidk.github.io/Demos/proyecto1/",
-  "image": "screenshot.png"
+  "servicio": "landing",
+  "tipo": "demo",
+  "imagen": "captura.webp",
+  "tecnologias": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "codigo": "https://github.com/YamiIDK/Demos/tree/main/proyecto1",
+  "demo": "https://yamiidk.github.io/Demos/proyecto1/",
+  "textos": {
+    "es": {
+      "titulo": "No Gluten Flour",
+      "problema": "Una marca de harinas sin gluten necesita presentar su catálogo y recibir consultas.",
+      "solucion": "Landing page con carrusel, catálogo de harinas y sección de contacto. El formulario es simulado."
+    },
+    "pt": {
+      "titulo": "No Gluten Flour",
+      "problema": "Uma marca de farinhas sem glúten precisa apresentar seu catálogo e receber contatos.",
+      "solucion": "Landing page com carrossel, catálogo de farinhas e seção de contato. O formulário é simulado."
+    },
+    "en": {
+      "titulo": "No Gluten Flour",
+      "problema": "A gluten-free flour brand needs to present its catalogue and receive enquiries.",
+      "solucion": "Landing page with a carousel, a flour catalogue and a contact section. The form is simulated."
+    }
+  }
 }

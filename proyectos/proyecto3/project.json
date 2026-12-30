@@ -1,8 +1,29 @@
 {
-  "title": "ContablePlus",
-  "description": "Landing Page para empresa de servicios contables",
-  "tech": ["HTML", "CSS", "javascript"],
-  "githubUrl": "https://github.com/YamiIDK/Demos/tree/main/proyecto3",
-  "demoUrl": "https://yamiidk.github.io/Demos/proyecto3/",
-  "image": "screenshot.png"
+  "servicio": "landing",
+  "tipo": "demo",
+  "imagen": "captura.webp",
+  "tecnologias": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "codigo": "https://github.com/YamiIDK/Demos/tree/main/proyecto3",
+  "demo": "https://yamiidk.github.io/Demos/proyecto3/",
+  "textos": {
+    "es": {
+      "titulo": "ContablePlus",
+      "problema": "Un despacho contable necesita mostrar sus servicios y captar consultas.",
+      "solucion": "Landing page que revela las secciones al bajar y avisa si falta algún campo del formulario. El envío es simulado."
+    },
+    "pt": {
+      "titulo": "ContablePlus",
+      "problema": "Um escritório de contabilidade precisa mostrar seus serviços e captar contatos.",
+      "solucion": "Landing page que revela as seções ao rolar e avisa se falta algum campo do formulário. O envio é simulado."
+    },
+    "en": {
+      "titulo": "ContablePlus",
+      "problema": "An accounting firm needs to show its services and attract enquiries.",
+      "solucion": "Landing page that reveals sections on scroll and warns about missing form fields. Sending is simulated."
+    }
+  }
 }

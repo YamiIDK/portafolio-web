@@ -2,301 +2,131 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cristian Gallardo | Soluciones Digitales</title>
-  
-  <!-- SEO -->
-  <meta name="description" content="Desarrollo soluciones digitales de alto rendimiento con optimización de costos para startups en crecimiento">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cristian Gallardo | Landing pages, automatizaciones y sistemas web</title>
+  <meta name="description" content="Desarrollador web independiente. Landing pages, automatizaciones y sistemas web por proyecto cerrado, en remoto, en español y portugués.">
   <link rel="canonical" href="https://yamiidk.github.io/portafolio-web/">
-  
-  <!-- Fonts -->
+  <meta property="og:title" content="Cristian Gallardo | Landing pages, automatizaciones y sistemas web">
+  <meta property="og:description" content="Desarrollador web independiente. Landing pages, automatizaciones y sistemas web por proyecto cerrado, en remoto, en español y portugués.">
+  <meta property="og:image" content="https://yamiidk.github.io/portafolio-web/assets/img/tu-foto.jpg">
+  <meta property="og:url" content="https://yamiidk.github.io/portafolio-web/">
+  <meta name="theme-color" content="#1d091c">
+  <link rel="icon" href="assets/img/faviconfinal.png">
+  <link rel="manifest" href="assets/img/site.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
-  
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  
-  <!-- Swiper CSS -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css"/>
-  
-  <!-- Custom CSS -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&display=swap">
   <link rel="stylesheet" href="css/styles.css">
-  
-
-
-<!-- favicon -->
-
-<link rel="icon" sizes="180x180" href="assets/img/faviconfinal.png">
-<!-- Manifest para PWA -->
-<link rel="manifest" href="assets/img/site.webmanifest">
 </head>
-<body class="bg-[#1d091c] text-white font-['Inter']">
-  
-  <!-- Header -->
-  <header class="fixed w-full z-50 bg-[#1d091c]/80 backdrop-blur-md border-b border-[#391338]/30">
-    <div class="container mx-auto px-4 py-4 flex justify-between items-center">
-      <div id="header-name" class="text-xl font-space-grotesk">Cristian Gallardo</div>
-      
-      <!-- Desktop Nav -->
-      <nav class="hidden md:flex space-x-8">
-        <a href="#inicio" class="hover:text-[#722671] transition">Inicio</a>
-        <a href="#perfil" class="hover:text-[#722671] transition">Mi Perfil</a>
-        <a href="#habilidades" class="hover:text-[#722671] transition">Habilidades</a>
-        <a href="#proyectos" class="hover:text-[#722671] transition">Proyectos</a>
-        <a href="#contacto" class="hover:text-[#722671] transition">Contacto</a>
+<body>
+  <a class="saltar" href="#contenido" data-i18n="saltar">Ir al contenido</a>
+  <header class="cabecera">
+    <div class="ancho cabecera-fila">
+      <a class="marca" href="index.html">Cristian Gallardo</a>
+      <nav>
+        <a href="#proyectos" data-i18n="nav_proyectos">Proyectos</a>
+        <a href="#servicios" data-i18n="nav_servicios">Servicios</a>
+        <a href="#sobre" data-i18n="nav_sobre">Sobre mí</a>
+        <a href="#contacto" data-i18n="nav_contacto">Contacto</a>
       </nav>
-      
-      <!-- Language Switch -->
-      <select id="lang-switch" class="bg-[#391338]/50 border border-[#561c54] rounded px-3 py-1 text-sm">
-  <option value="es">🇪🇸 Español</option>
-  <option value="en">🇺🇸 English</option>
-  <option value="pt">🇧🇷 Português</option>
-</select>
-      
-<!-- Mobile Menu Button -->
-<button id="mobile-menu-btn" class="md:hidden focus:outline-none" aria-label="Abrir menú" aria-expanded="false">
-  <svg class="w-6 h-6 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
-  </svg>
-</button>
-    
-    <!-- Mobile Menu -->
-    <nav id="mobile-menu" class="md:hidden bg-[#391338]/90 backdrop-blur-md">
-      <div class="container mx-auto px-4 py-4 space-y-3">
-        <a href="#inicio" class="block hover:text-[#722671]">Inicio</a>
-        <a href="#perfil" class="block hover:text-[#722671]">Mi Perfil</a>
-        <a href="#habilidades" class="block hover:text-[#722671]">Habilidades</a>
-        <a href="#proyectos" class="block hover:text-[#722671]">Proyectos</a>
-        <a href="#contacto" class="block hover:text-[#722671]">Contacto</a>
-      </div>
-    </nav>
+      <select id="idioma" aria-label="Idioma" data-i18n-aria="idioma">
+        <option value="es">Español</option>
+        <option value="pt">Português</option>
+        <option value="en">English</option>
+      </select>
+    </div>
   </header>
-
-  <!-- Hero Section -->
-  <section id="inicio" class="min-h-screen flex items-center pt-20">
-    <div class="container mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
-      <div data-aos="fade-right">
-        <h1 class="text-4xl md:text-6xl font-space-grotesk mb-6">
-          Arquitecto de Soluciones Digitales y Desarrollador Web Full Stack
-        </h1>
-        <p id="hero-subtitle" class="text-xl mb-8 text-[#e0e0e0]">
-          Construyo plataformas digitales robustas y escalables, enfocadas en ofrecer alto valor técnico a costos sostenibles para negocios en crecimiento.
-        </p>
-        <div class="flex flex-wrap gap-4">
-          <a href="#proyectos" class="btn-primary">
-            Explorar Proyectos
-          </a>
-          <a href="#contacto" class="border border-[#722671] hover:bg-[#722671]/20 px-6 py-3 rounded-lg font-semibold transition">
-            Contactar
-          </a>
+  <main id="contenido">
+    <section class="portada">
+      <div class="ancho portada-rejilla">
+        <div>
+          <h1 data-i18n="hero_titulo">Landing pages, automatizaciones y sistemas web por proyecto cerrado</h1>
+          <p class="entrada" data-i18n="hero_texto">Soy Cristian Gallardo, desarrollador independiente desde 2020. Trabajo en remoto, en español y portugués, y acordamos el alcance, el plazo y el precio antes de empezar.</p>
+          <div class="acciones">
+            <a class="boton" href="#proyectos" data-i18n="cta_proyectos">Ver proyectos</a>
+            <a class="boton boton-borde js-whatsapp" href="https://wa.me/5541991522263" target="_blank" rel="noopener" data-i18n="cta_whatsapp">Escribir por WhatsApp</a>
+          </div>
         </div>
+        <img class="retrato" src="assets/img/tu-foto.jpg" width="900" height="1200" alt="Cristian Gallardo">
       </div>
-      <div data-aos="fade-left" class="flex justify-center">
-        <img src="assets/img/tu-foto.jpg" alt="Cristian Gallardo" class="rounded-xl max-w-full h-auto shadow-2xl">
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Mi Perfil -->
-  <section id="perfil" class="py-20 bg-[#391338]/20">
-    <div class="container mx-auto px-4">
-      <h2 class="text-3xl font-space-grotesk mb-12 text-center" data-aos="fade-up">Mi Perfil</h2>
-      <div class="max-w-3xl mx-auto">
-        <div class="translucido rounded-xl p-8" data-aos="fade-up">
-          <h3 class="text-2xl font-semibold mb-4 text-[#722671]">La Perspectiva Gallardo</h3>
-          <p class="mb-6">
-            Creo en código limpio y tecnologías escalables. Uso herramientas open-source para reducir costos sin sacrificar calidad. 
-            Cada línea de código debe resolver un problema real del negocio.
-          </p>
-          
-          <h3 class="text-2xl font-semibold mb-4 text-[#722671]">Rol Educativo</h3>
-          <p class="mb-6">
-            Además del desarrollo, comparto mi expertise técnico a través de plataformas educativas para fomentar mejores prácticas en la comunidad.
-          </p>
-          
-          <h3 class="text-2xl font-semibold mb-4 text-[#722671]">Trayectoria</h3>
-          <ul class="space-y-2">
-            <li class="flex items-start">
-              <span class="text-[#722671] mr-2">▸</span>
-              <span>+5 años desarrollando soluciones web empresariales</span>
-            </li>
-            <li class="flex items-start">
-              <span class="text-[#722671] mr-2">▸</span>
-              <span>Especialista en arquitecturas escalables y optimización de costos</span>
-            </li>
-            <li class="flex items-start">
-              <span class="text-[#722671] mr-2">▸</span>
-              <span>Enfoque en startups y empresas en crecimiento</span>
-            </li>
+    <section id="proyectos" class="ancho seccion">
+      <h2 id="titulo-proyectos" class="titulo-grande" data-i18n="proy_titulo">¿Qué necesitas?</h2>
+      <p class="entrada" data-i18n="proy_texto">Elige un tipo de trabajo y mira un ejemplo. Las demos están indicadas como demos.</p>
+      <div class="filtros" role="group" aria-labelledby="titulo-proyectos">
+        <button type="button" data-filtro="" aria-pressed="true" data-i18n="f_todos">Ver todo</button>
+        <button type="button" data-filtro="landing" aria-pressed="false" data-i18n="f_landing">Landing pages</button>
+        <button type="button" data-filtro="automatizacion" aria-pressed="false" data-i18n="f_automatizacion">Automatizaciones</button>
+        <button type="button" data-filtro="sistema" aria-pressed="false" data-i18n="f_sistema">Sistemas web</button>
+      </div>
+      <div id="lista-proyectos" aria-live="polite"></div>
+    </section>
+
+    <section id="servicios" class="franja">
+      <div class="ancho seccion">
+        <h2 data-i18n="serv_titulo">Qué puedo hacer por tu negocio</h2>
+        <div class="tres">
+          <div><h3 data-i18n="s1_t">Landing pages</h3><p data-i18n="s1_p">Una página clara para presentar un producto o servicio y recibir consultas, adaptada a móvil.</p></div>
+          <div><h3 data-i18n="s2_t">Automatizaciones e integraciones</h3><p data-i18n="s2_p">Formularios conectados a hojas de cálculo, bots de Discord y scripts que quitan tareas repetitivas.</p></div>
+          <div><h3 data-i18n="s3_t">Sistemas web</h3><p data-i18n="s3_p">Aplicaciones con usuarios, base de datos y panel de gestión, hechas a la medida de tu proceso.</p></div>
+        </div>
+        <h2 class="segundo" data-i18n="como_titulo">Cómo trabajamos</h2>
+        <ol class="tres pasos">
+          <li><h3 data-i18n="c1_t">Me cuentas qué necesitas</h3><p data-i18n="c1_p">Con un mensaje basta. Te hago las preguntas que falten.</p></li>
+          <li><h3 data-i18n="c2_t">Recibes una propuesta cerrada</h3><p data-i18n="c2_p">Qué incluye, cuándo se entrega y cuánto cuesta, por escrito.</p></li>
+          <li><h3 data-i18n="c3_t">Construyo y entrego</h3><p data-i18n="c3_p">Ves avances durante el trabajo y revisas el resultado antes del cierre.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="sobre" class="ancho seccion dos">
+      <div>
+        <h2 data-i18n="sobre_titulo">Sobre mí</h2>
+        <p data-i18n="sobre_p1">Desarrollo sitios, automatizaciones y bots como independiente desde 2020. Me encargo tanto de lo que se ve como de lo que hay detrás, y también corrijo y mejoro proyectos que ya existen.</p>
+        <p data-i18n="sobre_p2">Hablo español como lengua materna, portugués intermedio e inglés básico. Vivo en Paraná, Brasil.</p>
+      </div>
+      <div>
+        <h2 data-i18n="tec_titulo">Con qué trabajo</h2>
+        <dl>
+          <dt data-i18n="tec_web">Web</dt><dd>HTML, CSS, JavaScript, WordPress, Elementor, Tailwind CSS</dd>
+          <dt data-i18n="tec_servidor">Servidor y datos</dt><dd>PHP, Laravel, Node.js, Python, Java, C#, MySQL</dd>
+          <dt data-i18n="tec_herr">Herramientas</dt><dd>Git, Make, Google Sheets, Discord, Claude, ChatGPT, Gemini</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section id="contacto" class="oscuro">
+      <div class="ancho seccion dos">
+        <div>
+          <h2 class="titulo-grande" data-i18n="cont_titulo">Cuéntame tu proyecto</h2>
+          <p data-i18n="cont_texto">Dime qué necesitas y para cuándo. Puedes escribir en español o en portugués.</p>
+          <ul class="directo">
+            <li><a class="js-whatsapp" href="https://wa.me/5541991522263" target="_blank" rel="noopener">WhatsApp: +55 41 99152-2263</a></li>
+            <li><a href="mailto:crisd.gallardo.br@gmail.com">crisd.gallardo.br@gmail.com</a></li>
           </ul>
         </div>
+        <form id="formulario" action="https://formspree.io/f/xovwylld" method="POST">
+          <label for="nombre" data-i18n="nombre">Nombre</label>
+          <input id="nombre" name="name" autocomplete="name" required>
+          <label for="correo" data-i18n="correo">Correo electrónico</label>
+          <input id="correo" name="email" type="email" autocomplete="email" required>
+          <label for="mensaje" data-i18n="mensaje">Mensaje</label>
+          <p id="ayuda" class="ayuda" data-i18n="mensaje_ayuda">Qué necesitas, para cuándo y algún ejemplo que te guste.</p>
+          <textarea id="mensaje" name="message" rows="5" aria-describedby="ayuda" required></textarea>
+          <button class="boton" type="submit" data-i18n="enviar">Enviar mensaje</button>
+          <p id="estado" role="status"></p>
+        </form>
       </div>
-    </div>
-  </section>
-
-  <!-- Habilidades -->
-  <section id="habilidades" class="py-20">
-    <div class="container mx-auto px-4">
-      <h2 class="text-3xl font-space-grotesk mb-12 text-center" data-aos="fade-up">Habilidades Técnicas</h2>
-      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6" data-aos="fade-up">
-        <div class="skill-card">
-          <h3 class="text-xl font-semibold mb-4 text-[#722671]">Frontend</h3>
-          <ul class="space-y-2">
-            <li>React.js</li>
-            <li>Vue.js</li>
-            <li>Tailwind CSS</li>
-            <li>JavaScript ES6+</li>
-          </ul>
-        </div>
-        <div class="skill-card">
-          <h3 class="text-xl font-semibold mb-4 text-[#722671]">Backend</h3>
-          <ul class="space-y-2">
-            <li>Node.js</li>
-            <li>Python</li>
-            <li>Express.js</li>
-            <li>REST APIs</li>
-          </ul>
-        </div>
-        <div class="skill-card">
-          <h3 class="text-xl font-semibold mb-4 text-[#722671]">Bases de Datos</h3>
-          <ul class="space-y-2">
-            <li>PostgreSQL</li>
-            <li>MongoDB</li>
-            <li>Redis</li>
-            <li>Firebase</li>
-          </ul>
-        </div>
-        <div class="skill-card">
-          <h3 class="text-xl font-semibold mb-4 text-[#722671]">DevOps</h3>
-          <ul class="space-y-2">
-            <li>Docker</li>
-            <li>Git</li>
-            <li>AWS</li>
-            <li>CI/CD</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Proyectos -->
-  <section id="proyectos" class="py-16 md:py-24">
-    <div class="container mx-auto px-4">
-        <h2 id="projects-title" class="text-3xl md:text-4xl font-space-grotesk font-bold text-center mb-12" data-aos="fade-up">Proyectos Recientes</h2>
-        
-        <div class="swiper-container-wrapper"> 
-            
-            <div id="projects-slider" class="swiper overflow-visible">
-                <div class="swiper-wrapper">
-                    <div class="swiper-slide">Cargando...</div> 
-                </div>
-
-                <div class="swiper-pagination"></div>
-                <div class="swiper-button-prev"></div>
-                <div class="swiper-button-next"></div>
-            </div>
-            
-            <button id="expand-projects" class="btn-primary mt-8 mx-auto block" style="width: fit-content;">
-                Ver todos
-            </button>
-        </div>
-
-        <div id="projects-grid" class="hidden grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-8">
-            </div>
-
-    </div>
-</section>
-
-<!-- Contacto -->
-<section id="contacto" class="py-20 bg-[#391338]/20">
-  <div class="container mx-auto px-4">
-    <h2 id="contact-title" class="text-3xl font-space-grotesk mb-12 text-center" data-aos="fade-up">Colaboremos en tu Próxima Solución Digital</h2>
-    
-    <div class="max-w-2xl mx-auto">
-      <p id="contact-subtitle" class="text-center mb-8 text-lg" data-aos="fade-up">
-        Si tu negocio requiere una plataforma robusta y un enfoque técnico eficiente en costos, contáctame para evaluar tu proyecto sin compromiso.
-      </p>
-      
-      <form id="contact-form" class="bg-[#1d091c]/80 backdrop-blur-sm border-2 border-[#722671] rounded-xl p-8 shadow-2xl" data-aos="fade-up">
-        <div class="mb-6">
-          <label id="contact-name-label" for="name" class="block mb-2 text-white font-semibold">Nombre</label>
-          <input type="text" id="name" name="name" required 
-                 class="w-full bg-[#391338]/70 border-2 border-[#561c54] rounded-lg px-4 py-3 text-white focus:outline-none focus:border-[#722671] focus:ring-2 focus:ring-[#722671]/50 transition"
-                 placeholder="Tu nombre completo">
-        </div>
-        
-        <div class="mb-6">
-          <label id="contact-email-label" for="email" class="block mb-2 text-white font-semibold">Email</label>
-          <input type="email" id="email" name="email" required 
-                 class="w-full bg-[#391338]/70 border-2 border-[#561c54] rounded-lg px-4 py-3 text-white focus:outline-none focus:border-[#722671] focus:ring-2 focus:ring-[#722671]/50 transition"
-                 placeholder="tu@email.com">
-        </div>
-        
-        <div class="mb-6">
-          <label id="contact-message-label" for="message" class="block mb-2 text-white font-semibold">Mensaje</label>
-          <textarea id="message" name="message" rows="5" required 
-                      class="w-full bg-[#391338]/70 border-2 border-[#561c54] rounded-lg px-4 py-3 text-white focus:outline-none focus:border-[#722671] focus:ring-2 focus:ring-[#722671]/50 transition resize-none"
-                      placeholder="Cuéntame sobre tu proyecto..."></textarea>
-        </div>
-        
-        <button id="contact-submit-btn" type="submit" 
-                class="w-full bg-gradient-to-r from-[#722671] to-[#561c54] hover:from-[#561c54] hover:to-[#391338] text-white font-bold py-4 px-6 rounded-lg shadow-lg transform transition hover:scale-105 hover:shadow-xl focus:outline-none focus:ring-2 focus:ring-[#722671]/50">
-          Enviar Mensaje
-        </button>
-      </form>
-      
-      <div class="mt-12 text-center" data-aos="fade-up">
-        <p id="contact-direct-text" class="mb-4 text-white text-lg">O contáctame directamente:</p>
-        <div class="flex justify-center space-x-6">
-          <a href="https://wa.me/+5595984407492" class="bg-[#722671]/20 hover:bg-[#722671]/40 p-3 rounded-full transition">
-            <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
-              <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
-            </svg>
-          </a>
-          <a href="https://linkedin.com/in/cristian-gallardo-935321160" target="_blank" class="bg-[#722671]/20 hover:bg-[#722671]/40 p-3 rounded-full transition">
-            <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
-              <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
-            </svg>
-          </a>
-          <a href="https://github.com/YamiIDK" target="_blank" class="bg-[#722671]/20 hover:bg-[#722671]/40 p-3 rounded-full transition">
-            <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
-              <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-            </svg>
-          </a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-  <!-- Footer -->
-  <footer class="py-8 border-t border-[#391338]/50">
-    <div class="container mx-auto px-4 text-center">
-      <p>&copy; 2025 - Cristian Gallardo - Soluciones Digitales</p>
-      <div class="mt-4 flex justify-center space-x-4">
-        <a href="https://linkedin.com/in/cristian-gallardo-935321160/" target="_blank" class="hover:text-[#722671] transition">
-          LinkedIn
-        </a>
-        <a href="https://github.com/YamiIDK" target="_blank" class="hover:text-[#722671] transition">
-          GitHub
-        </a>
-      </div>
+    </section>
+  </main>
+  <footer class="pie">
+    <div class="ancho pie-fila">
+      <span>© 2026 Cristian Gallardo</span>
+      <a href="https://github.com/YamiIDK" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://linkedin.com/in/cristian-gallardo-935321160/" target="_blank" rel="noopener">LinkedIn</a>
     </div>
   </footer>
-
-  <!-- Scripts -->
-  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
   <script src="js/main.js"></script>
-  
-  <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=GA_TRACKING_ID"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'GA_TRACKING_ID');
-  </script>
-  <!-- Justo antes de cerrar el body -->
 </body>
 </html>

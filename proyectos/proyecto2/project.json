@@ -1,8 +1,29 @@
 {
-  "title": "Call ME",
-  "description": "Landing Page para empresa atencion al cliente y Callcenter",
-  "tech": ["HTML", "CSS", "javascript"],
-  "githubUrl": "https://github.com/YamiIDK/Demos/tree/main/proyecto2",
-  "demoUrl": "https://yamiidk.github.io/Demos/proyecto2/",
-  "image": "screenshot.png"
+  "servicio": "landing",
+  "tipo": "demo",
+  "imagen": "captura.webp",
+  "tecnologias": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "codigo": "https://github.com/YamiIDK/Demos/tree/main/proyecto2",
+  "demo": "https://yamiidk.github.io/Demos/proyecto2/",
+  "textos": {
+    "es": {
+      "titulo": "Call ME",
+      "problema": "Un centro de atención al cliente necesita explicar sus servicios a otras empresas.",
+      "solucion": "Landing page con carrusel, servicios y formulario de contacto de muestra."
+    },
+    "pt": {
+      "titulo": "Call ME",
+      "problema": "Uma central de atendimento precisa explicar seus serviços a outras empresas.",
+      "solucion": "Landing page com carrossel, serviços e formulário de contato de demonstração."
+    },
+    "en": {
+      "titulo": "Call ME",
+      "problema": "A call centre needs to explain its services to other companies.",
+      "solucion": "Landing page with a carousel, services and a sample contact form."
+    }
+  }
 }
