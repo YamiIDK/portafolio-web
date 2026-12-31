@@ -13,17 +13,17 @@
     "es": {
       "titulo": "Call ME",
       "problema": "Un centro de atención al cliente necesita explicar sus servicios a otras empresas.",
-      "solucion": "Landing page con carrusel, servicios y formulario de contacto de muestra."
+      "solucion": "Landing page adaptada a móvil, con servicios, carrusel de testimonios y formulario de contacto. La empresa, los testimonios y el envío son simulados."
     },
     "pt": {
       "titulo": "Call ME",
       "problema": "Uma central de atendimento precisa explicar seus serviços a outras empresas.",
-      "solucion": "Landing page com carrossel, serviços e formulário de contato de demonstração."
+      "solucion": "Landing page adaptada ao celular, com serviços, carrossel de depoimentos e formulário de contato. A empresa, os depoimentos e o envio são simulados."
     },
     "en": {
       "titulo": "Call ME",
       "problema": "A call centre needs to explain its services to other companies.",
-      "solucion": "Landing page with a carousel, services and a sample contact form."
+      "solucion": "Mobile-ready landing page with services, a testimonial carousel and a contact form. The company, testimonials and sending are simulated."
     }
   }
 }
