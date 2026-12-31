@@ -1,0 +1,29 @@
+{
+  "servicio": "landing",
+  "tipo": "demo",
+  "imagen": "captura.webp",
+  "tecnologias": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "codigo": "https://github.com/YamiIDK/Demos/tree/main/negocio-local",
+  "demo": "https://yamiidk.github.io/Demos/negocio-local/",
+  "textos": {
+    "es": {
+      "titulo": "Fuente Clara, negocio local",
+      "problema": "Un reparto de agua necesita recibir pedidos claros y que sus vecinos sepan si llega a su barrio.",
+      "solucion": "Página en español y portugués donde el cliente arma el pedido, consulta la zona y ve el mensaje de WhatsApp ya escrito. El negocio es ficticio y no se envía nada."
+    },
+    "pt": {
+      "titulo": "Fuente Clara, negócio local",
+      "problema": "Uma entrega de água precisa receber pedidos claros e mostrar se atende cada bairro.",
+      "solucion": "Página em português e espanhol em que o cliente monta o pedido, consulta a área de entrega e vê a mensagem de WhatsApp já escrita. O negócio é fictício e nada é enviado."
+    },
+    "en": {
+      "titulo": "Fuente Clara, local business",
+      "problema": "A water delivery business needs clear orders and a way to show which areas it covers.",
+      "solucion": "Page in Spanish and Portuguese where customers build an order, check the delivery area and see the WhatsApp message already written. The business is fictional and nothing is sent."
+    }
+  }
+}
