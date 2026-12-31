@@ -1,6 +1,6 @@
 {
   "servicio": "automatizacion",
-  "tipo": "",
+  "tipo": "prueba",
   "imagen": "captura.webp",
   "tecnologias": [
     "WordPress",
@@ -15,17 +15,17 @@
     "es": {
       "titulo": "Econet, captación con e-book",
       "problema": "Conseguir contactos interesados en cumplimiento tributario a cambio de un e-book gratuito.",
-      "solucion": "Landing page en WordPress con formulario de descarga y automatización en Make hacia Google Sheets. El enlace muestra una copia estática."
+      "solucion": "Landing page en WordPress. Al enviar el formulario, un flujo en Make mandaba el e-book por correo y guardaba el contacto en Google Sheets. El enlace muestra una copia estática."
     },
     "pt": {
       "titulo": "Econet, captação com e-book",
       "problema": "Conseguir contatos interessados em conformidade tributária em troca de um e-book gratuito.",
-      "solucion": "Landing page em WordPress com formulário de download e automação no Make para o Google Sheets. O link mostra uma cópia estática."
+      "solucion": "Landing page em WordPress. Ao enviar o formulário, um fluxo no Make mandava o e-book por e-mail e guardava o contato no Google Sheets. O link mostra uma cópia estática."
     },
     "en": {
       "titulo": "Econet, e-book lead page",
       "problema": "Get contacts interested in tax compliance in exchange for a free e-book.",
-      "solucion": "WordPress landing page with a download form and a Make automation into Google Sheets. The link shows a static copy."
+      "solucion": "WordPress landing page. When the form was sent, a Make workflow emailed the e-book and saved the contact in Google Sheets. The link shows a static copy."
     }
   }
 }

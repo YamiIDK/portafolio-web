@@ -10,7 +10,7 @@ Web publicada en https://yamiidk.github.io/portafolio-web/. Es HTML, CSS y JavaS
 
 1. Crea `proyectos/<id>/` con una captura y un `project.json` (copia uno existente). El `<id>` lleva solo letras, números y guiones.
 2. `servicio`: `landing`, `automatizacion` o `sistema`.
-3. `tipo`: `demo`, `practica` o `cliente`. Una demo se marca siempre como demo. Vacío oculta la etiqueta.
+3. `tipo`: `demo`, `practica`, `prueba` (prueba técnica) o `cliente`. Una demo se marca siempre como demo. Vacío oculta la etiqueta.
 4. Escribe `titulo`, `problema` y `solucion` en `es`, `pt` y `en`.
 5. Para mostrarlo en la portada, añade el `<id>` a `projects-list.json`. El orden de esa lista es el de la página.
 
