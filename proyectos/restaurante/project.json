@@ -1,0 +1,29 @@
+{
+  "servicio": "landing",
+  "tipo": "demo",
+  "imagen": "captura.webp",
+  "tecnologias": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "codigo": "https://github.com/YamiIDK/Demos/tree/main/restaurante",
+  "demo": "https://yamiidk.github.io/Demos/restaurante/",
+  "textos": {
+    "es": {
+      "titulo": "La Higuera, restaurante",
+      "problema": "Un restaurante necesita que se vea qué hay para comer, dónde está y cómo reservar.",
+      "solucion": "Página en español y portugués con carta legible en el móvil, horarios, plano y reserva eligiendo la mesa en el patio. El restaurante es ficticio y la reserva es simulada."
+    },
+    "pt": {
+      "titulo": "La Higuera, restaurante",
+      "problema": "Um restaurante precisa mostrar o que tem para comer, onde fica e como reservar.",
+      "solucion": "Página em português e espanhol com cardápio fácil de ler no celular, horários, mapa e reserva com escolha da mesa no pátio. O restaurante é fictício e a reserva é simulada."
+    },
+    "en": {
+      "titulo": "La Higuera, restaurant",
+      "problema": "A restaurant needs to show what there is to eat, where it is and how to book.",
+      "solucion": "Page in Spanish and Portuguese with a mobile-friendly menu, opening hours, a map and booking by picking a table on the patio plan. The restaurant is fictional and booking is simulated."
+    }
+  }
+}
